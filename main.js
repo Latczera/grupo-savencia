@@ -75,7 +75,7 @@ if (donorForm) {
 
     // Número de WhatsApp da equipe (AJUSTAR ANTES DE PUBLICAR)
     // Formato: somente números, com DDI. Exemplo Brasil: 55 + DDD + número.
-    const phoneNumber = "5500000000000";
+    const phoneNumber = "+5515997924413";
 
     const url = `https://wa.me/${phoneNumber}?text=${message}`;
 
