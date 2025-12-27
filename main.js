@@ -60,7 +60,7 @@ if (donorForm) {
     const observacoes = formData.get("observacoes")?.toString().trim() || "";
 
     // Mensagem base
-    let message = `Olá, quero participar do programa Savencia pela Vida.%0A`;
+    let message = `Olá, quero participar do programa Amigos Do Sangue.%0A`;
     message += `%0ANome: ${nome}`;
     message += `%0AIdade: ${idade}`;
     message += `%0ATipo sanguíneo: ${tipoSanguineo}`;
